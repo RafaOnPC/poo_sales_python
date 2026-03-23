@@ -17,7 +17,7 @@ for v in ventas:
 
 print("\nTotal general: ", total_ventas)
 
-# Objeto - lista - dataframe
+# Objeto - lista - diccionario - dataframe
 import pandas as pd
 
 # list comprehension -> [lo que quiero guardar(x*2) for x in range(10) if condicion]
@@ -30,3 +30,7 @@ lista = [{
 
 
 print(lista)
+
+df_ventas = pd.DataFrame(lista)
+
+print(df_ventas)
