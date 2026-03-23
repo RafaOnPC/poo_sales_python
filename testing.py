@@ -16,3 +16,17 @@ for v in ventas:
     total_ventas += v.total_con_igv()
 
 print("\nTotal general: ", total_ventas)
+
+# Objeto - lista - dataframe
+import pandas as pd
+
+# list comprehension -> [lo que quiero guardar(x*2) for x in range(10) if condicion]
+
+lista = [{
+    "producto": v.producto,
+    "cantidad": v.cantidad,
+    "total": v.total_con_igv()
+} for v in ventas]
+
+
+print(lista)
